@@ -2,18 +2,14 @@
 
 
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="38" alt="wave"> Satej Patil
+# <img src="assets/clawd/walk_in.gif" width="80" alt="Clawd walking in" title="Walking in"> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="38" alt="wave"> Satej Patil
 
 **AI Product Manager · Technical Business Analyst · GenAI Builder**
 
 Using AI to amplify human insight, creativity, and execution.
 
 <p align="center">
-  <img src="assets/clawd/walk_in.gif" width="120" alt="Walking in" title="Walking in">&nbsp;&nbsp;
-  <img src="assets/clawd/cook_pancake.gif" width="120" alt="Pancake flip" title="Pancake flip">&nbsp;&nbsp;
-  <img src="assets/clawd/life_vacuum.gif" width="120" alt="Vacuuming" title="Vacuuming">&nbsp;&nbsp;
-  <img src="assets/clawd/emo_smug_shades.gif" width="120" alt="Smug shades" title="Smug shades">&nbsp;&nbsp;
-  <img src="assets/clawd/teleport.gif" width="120" alt="Spin teleport" title="Spin teleport">
+  <img src="assets/clawd/cook_pancake.gif" width="120" alt="Pancake flip" title="Pancake flip">
 </p>
 
 <br/>
@@ -64,7 +60,7 @@ Using AI to amplify human insight, creativity, and execution.
 <p align="center">
   <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/claude-color.png" width="48" alt="Claude" title="Claude">&nbsp;&nbsp;
   <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/claudecode-color.png" width="48" alt="Claude Code" title="Claude Code">&nbsp;&nbsp;
-  <a href="https://github.com/khiqwq/clawd-400"><img src="https://raw.githubusercontent.com/khiqwq/clawd-400/a06aef40b8e15a1049c6c94052c51922a5bdefa4/gifs/173_dev_laptop_front.gif" width="64" alt="Claude Code" title="Claude Code (GIF by 风花叶, CC BY 4.0)"></a>&nbsp;&nbsp;
+  <a href="https://github.com/khiqwq/clawd-400"><img src="assets/clawd/dev_laptop_front.gif" width="64" alt="Claude Code" title="Claude Code (GIF by 风花叶, CC BY 4.0)"></a>&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@latest/dark/mcp.png"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/mcp.png" width="48" alt="MCP" title="MCP"></picture>&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@latest/dark/openai.png"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/openai.png" width="48" alt="ChatGPT" title="ChatGPT"></picture>&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@latest/dark/codex.png"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/codex.png" width="48" alt="Codex" title="Codex"></picture>&nbsp;&nbsp;
@@ -260,6 +256,6 @@ I'm especially interested in roles where I can combine:
 
 <sub>Chicago, IL · Open to new opportunities</sub>
 
-<sub>Pixel Clawd animations: <a href="https://github.com/khiqwq/clawd-400">Clawd 400</a> by 风花叶, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Unofficial fan art; Clawd is Anthropic's mascot.</sub>
+<sub>Pixel Clawd animations: <a href="https://github.com/khiqwq/clawd-400">Clawd 400</a> by 风花叶, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (walking-in GIF cropped). Unofficial fan art; Clawd is Anthropic's mascot.</sub>
 
 </div>
