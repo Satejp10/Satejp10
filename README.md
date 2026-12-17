@@ -8,6 +8,14 @@
 
 Using AI to amplify human insight, creativity, and execution.
 
+<p align="center">
+  <img src="assets/clawd/walk_in.gif" width="120" alt="Walking in" title="Walking in">&nbsp;&nbsp;
+  <img src="assets/clawd/cook_pancake.gif" width="120" alt="Pancake flip" title="Pancake flip">&nbsp;&nbsp;
+  <img src="assets/clawd/life_vacuum.gif" width="120" alt="Vacuuming" title="Vacuuming">&nbsp;&nbsp;
+  <img src="assets/clawd/emo_smug_shades.gif" width="120" alt="Smug shades" title="Smug shades">&nbsp;&nbsp;
+  <img src="assets/clawd/teleport.gif" width="120" alt="Spin teleport" title="Spin teleport">
+</p>
+
 <br/>
 
 <table>
@@ -112,6 +120,8 @@ Previously, I led evaluation and rollout work for **GitHub Copilot + Microsoft 3
 ---
 
 ## What I work on
+
+<img src="assets/clawd/dev_compile_bar.gif" width="120" align="right" alt="Compiling…" title="Compiling…">
 
 - **AI product workflows** — RAG systems, prompt/context engineering, agentic workflows, AI-assisted productivity
 - **Technical business analysis** — requirements, process mapping, stakeholder discovery, systems thinking
@@ -222,6 +232,8 @@ User Research · Persona Development · Journey Mapping · Usability Testing · 
 
 ## Current focus
 
+<img src="assets/clawd/stairs_climb.gif" width="120" align="right" alt="Climbing stairs" title="Climbing stairs">
+
 I'm especially interested in roles where I can combine:
 
 - product thinking
@@ -239,10 +251,15 @@ I'm especially interested in roles where I can combine:
 
 ### Connect
 
+<img src="assets/clawd/life_post_letter.gif" width="120" alt="Posting a letter" title="Posting a letter">&nbsp;&nbsp;
+<img src="assets/clawd/walk_out_door.gif" width="120" alt="Out the door" title="Out the door">
+
 [LinkedIn](https://www.linkedin.com/in/satejp10/) · [Email](mailto:satejp10@gmail.com) · [Medium](https://medium.com/@satejp10) · [GitHub](https://github.com/Satejp10)
 
 <br/>
 
 <sub>Chicago, IL · Open to new opportunities</sub>
+
+<sub>Pixel Clawd animations: <a href="https://github.com/khiqwq/clawd-400">Clawd 400</a> by 风花叶, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Unofficial fan art; Clawd is Anthropic's mascot.</sub>
 
 </div>
