@@ -2,7 +2,7 @@
 
 
 
-# <img src="assets/clawd/walk_in.gif" width="80" alt="Clawd walking in" title="Walking in"> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="38" alt="wave"> Satej Patil
+# <img src="assets/clawd/walk_in.gif" width="80" alt="Clawd walking in" title="Walking in"> Satej Patil
 
 **AI Product Manager · Technical Business Analyst · GenAI Builder**
 
