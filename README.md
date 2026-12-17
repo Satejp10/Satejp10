@@ -56,6 +56,7 @@ Using AI to amplify human insight, creativity, and execution.
 <p align="center">
   <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/claude-color.png" width="48" alt="Claude" title="Claude">&nbsp;&nbsp;
   <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/claudecode-color.png" width="48" alt="Claude Code" title="Claude Code">&nbsp;&nbsp;
+  <a href="https://github.com/khiqwq/clawd-400"><img src="https://raw.githubusercontent.com/khiqwq/clawd-400/a06aef40b8e15a1049c6c94052c51922a5bdefa4/gifs/173_dev_laptop_front.gif" width="64" alt="Claude Code" title="Claude Code (GIF by 风花叶, CC BY 4.0)"></a>&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@latest/dark/mcp.png"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/mcp.png" width="48" alt="MCP" title="MCP"></picture>&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@latest/dark/openai.png"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/openai.png" width="48" alt="ChatGPT" title="ChatGPT"></picture>&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@latest/dark/codex.png"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/codex.png" width="48" alt="Codex" title="Codex"></picture>&nbsp;&nbsp;
