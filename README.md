@@ -140,7 +140,7 @@ Previously, I led evaluation and rollout work for **GitHub Copilot + Microsoft 3
 
 ## Selected work
 
-Interactive infographics & data visualizations — built with Claude, served live via GitHub Pages.
+Games, maps and infographics I built with Claude.
 
 <!-- SELECTED-WORK:START -->
 <table>
