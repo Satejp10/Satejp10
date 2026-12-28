@@ -145,7 +145,7 @@ Games, maps and infographics I built with Claude.
 <!-- SELECTED-WORK:START -->
 <p align="center">
   <a href="https://satejp10.github.io/Clawdvania/"><img src="https://raw.githubusercontent.com/Satejp10/claude-works/main/assets/profile-cards/clawdvania.png" alt="Clawdvania: a walk home at dusk, playable in your browser" width="400"></a>
-  <picture><img src="https://raw.githubusercontent.com/Satejp10/claude-works/main/assets/profile-cards/the-true-north.png" alt="The True North: an unofficial fan map of Westeros" width="400"></picture>
+  <a href="https://satejp10.github.io/westeros-north-map/"><img src="https://raw.githubusercontent.com/Satejp10/claude-works/main/assets/profile-cards/the-true-north.png" alt="The True North: an unofficial fan map of Westeros" width="400"></a>
   <a href="https://satejp10.github.io/kettle-island/"><img src="https://raw.githubusercontent.com/Satejp10/claude-works/main/assets/profile-cards/kettle-island.png" alt="Kettle Island: a snowy place to walk around in your browser" width="400"></a>
   <a href="https://satejp10.github.io/claude-works/works/ai-usage-split-2026.html"><img src="https://raw.githubusercontent.com/Satejp10/claude-works/main/assets/profile-cards/who-uses-ai.png" alt="Who uses AI in 2026: who pays for AI, and what it gets used for" width="400"></a>
   <a href="https://satejp10.github.io/claude-works/works/model-switching-drift.html"><img src="https://raw.githubusercontent.com/Satejp10/claude-works/main/assets/profile-cards/the-switch-matrix.png" alt="The Switch Matrix: when one AI model finishes another's chat" width="400"></a>
